@@ -1,0 +1,13 @@
+employee:
+  name: Anubhab
+  role: Devops Trainee
+  experience: Beginner
+
+technologies:
+  - Git
+  - Github
+  - YAML
+
+learning:
+  current_topic: YAML
+  next_topic: Github Actions
